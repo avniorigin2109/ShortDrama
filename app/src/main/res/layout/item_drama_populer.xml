@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:foreground="@drawable/ripple_animm"
+    android:layout_gravity="center|top"
+    android:layout_margin="10dp">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_image"
+        app:cardBackgroundColor="@color/bg_color"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        app:cardCornerRadius="7dp">
+
+        <ImageView
+            android:id="@+id/ivDramaImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_launcher_round" />
+    </androidx.cardview.widget.CardView>
+
+    <RelativeLayout
+        android:layout_below="@+id/card_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+
+
+
+        <LinearLayout
+            android:layout_alignParentTop="true"
+            android:id="@+id/llCategories"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="5dp"
+            android:gravity="start">
+
+
+
+        </LinearLayout>
+        <TextView
+            android:layout_below="@+id/llCategories"
+            android:id="@+id/tvDramaTitle"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="5dp"
+            android:singleLine="true"
+            android:fontFamily="@font/gilroy_medium"
+            android:textColor="@color/white"
+            android:textSize="14sp">
+
+        </TextView>
+
+    </RelativeLayout>
+
+
+
+
+</RelativeLayout>

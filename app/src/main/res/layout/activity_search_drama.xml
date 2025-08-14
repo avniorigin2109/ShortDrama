@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color"
+    tools:context=".activity.SearchDramaActivity">
+
+
+    <RelativeLayout
+        android:id="@+id/rel_top"
+        android:layout_width="match_parent"
+        android:layout_height="55dp">
+
+        <ImageView
+            android:id="@+id/IvBack"
+            android:layout_margin="10dp"
+            android:foreground="@drawable/ripple_round_anim"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_back_arrow"
+            android:layout_width="32dp"
+            android:layout_height="32dp">
+
+        </ImageView>
+
+
+        <RelativeLayout
+            android:foreground="@drawable/ripple_animm_30"
+            android:id="@+id/rel_search"
+            android:layout_marginEnd="10dp"
+            android:layout_centerVertical="true"
+            android:background="@drawable/bg_search"
+            android:layout_toEndOf="@+id/IvBack"
+            android:layout_width="match_parent"
+            android:layout_height="40dp">
+
+            <ImageView
+                android:id="@+id/iv_search"
+                android:layout_margin="10dp"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_search"
+                android:layout_width="35dp"
+                android:layout_height="35dp">
+
+            </ImageView>
+
+            <EditText
+                android:id="@+id/et_search"
+                android:textSize="13sp"
+                android:fontFamily="@font/gilroy_medium"
+                android:layout_toEndOf="@+id/iv_search"
+                android:layout_centerVertical="true"
+                android:background="@android:color/transparent"
+                android:textColor="@color/white"
+                android:textColorHint="@color/tag_text_color"
+                android:hint="@string/str_search"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+            </EditText>
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/revsearchData"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_main_gradient"
+        android:layout_below="@+id/rel_top"
+        android:layout_above="@+id/progressBar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </androidx.recyclerview.widget.RecyclerView>
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:visibility="gone"
+        android:indeterminateTint="@color/white"
+        android:progressBackgroundTint="@color/white"
+        style="?android:attr/progressBarStyleLarge"/>
+</RelativeLayout>
