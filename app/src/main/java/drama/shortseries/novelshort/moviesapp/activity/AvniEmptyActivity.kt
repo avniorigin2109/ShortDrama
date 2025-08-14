@@ -17,5 +17,9 @@ class AvniEmptyActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        println("this is contented in my second commit")
+        println("local channge")
+        println("experimatnal")
     }
 }
